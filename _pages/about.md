@@ -37,7 +37,7 @@ He has published more than 30 peer-reviewed papers, which have collectively rece
 
 My recent research explores <span class="topic-accent">Recursive Discovery Intelligence</span>, the idea that what an intelligent system discovers should guide what it examines next. The broader goal is to understand how the co-evolution of data, models, and machine/human experience can support more general intelligence. My previous works mainly focused on **subtle visual discovery (微视觉探索)** across various applications, including healthcare AI, multimodal AI, and high-precision computer vision.
 
-<strong><u>🌟Research Opportunities🌟</u></strong> Our research group at MBZUAI is recruiting remote interns, visiting students, and postdocs. Please feel free to contact me (📨 <a href="mailto:{{ site.author.email | escape }}">{{ site.author.email | escape }}</a>) if you’re interested in any of these roles. We also welcome discussions and collaborations across diverse AI topics.
+<strong><u>🌟Research Opportunities🌟</u></strong> Our research group at MBZUAI is recruiting visiting students and postdocs. Please feel free to contact me (📨 <a href="mailto:{{ site.author.email | escape }}">{{ site.author.email | escape }}</a>) if you’re interested in any of these roles. We also welcome discussions and collaborations across diverse AI topics.
 
 # 🔥 News
 
@@ -751,6 +751,7 @@ In real-world vision systems such as autonomous driving (e.g., distant traffic s
 
 
 # 🏆 Honors and Awards
+- `2026` Stanford/Elsevier Top 2% Scientists List 2025
 - `2026` CVPR 2026 Outstanding Reviewer Award (Top 5%=??/17491, [Link](https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf))
 - `2025` MICCAI Young Scientist Publication Impact Award (Top ~0.2% among 2020-2024 accepted papers, [Link](https://miccai.org/index.php/about-miccai/awards/young-scientist-impact-award/))
 - `2025` CVPR 2025 Outstanding Reviewer Award (Top 5.6%=711/12000+, [Link](https://cvpr.thecvf.com/Conferences/2025/ProgramCommittee#all-outstanding-reviewer))
